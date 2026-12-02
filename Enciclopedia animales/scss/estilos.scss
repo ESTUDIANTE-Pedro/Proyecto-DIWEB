@@ -127,21 +127,30 @@ body {
     }
   }
 }
+// =========================================
+// 4. PORTADA: ESTRUCTURA EN DOS COLUMNAS
+// =========================================
+.portada-grid {
+  max-width: 1350px;                 // Aprovecha el ancho de pantallas panorámicas
+  margin: 2.5rem auto;               // Centrado con aire arriba y abajo
+  padding: 0 2rem;                   // Margen de seguridad a los lados
+  display: grid;                     // Activa cuadrícula
+  grid-template-columns: 1.3fr 1fr;  // Izquierda más ancha (carrusel) / Derecha (texto)
+  gap: 2.5rem;                       // Separación entre ambas columnas
+  align-items: stretch;              // Iguala la altura de ambas columnas
+}
 
 // =========================================
-// 4. IMÁGENES EN EL INDEX (CARRUSEL)
+// 5. CARRUSEL DE IMÁGENES (COLUMNA IZQUIERDA)
 // =========================================
 .carrusel {
   position: relative;
-  width: 90%;
-  max-width: 1200px;
-  height: 620px;
-  margin: 2rem auto;
+  width: 100%;                       // Ocupa el 100% de su columna izquierda
+  min-height: 500px;                 // Altura equilibrada con el texto de al lado
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 
-  // Cada diapositiva (foto + nombre) cambia sincronizada
   &__item {
     position: absolute;
     inset: 0;
@@ -159,10 +168,9 @@ body {
     height: 100%;
     object-fit: cover;
     object-position: center;
-    transition: transform 0.5s ease; // Transición suave del zoom
+    transition: transform 0.5s ease;
   }
 
-  // Etiqueta con el nombre del animal (oculta por defecto)
   &__nombre {
     position: absolute;
     bottom: 1.5rem;
@@ -178,10 +186,9 @@ body {
     transition: opacity 0.3s ease, transform 0.3s ease;
   }
 
-  // Al pasar el ratón por el carrusel: zoom a la foto y aparece el nombre
   &:hover {
     .carrusel__img {
-      transform: scale(1.06); // Aumenta un 6% suavemente
+      transform: scale(1.06);
     }
 
     .carrusel__nombre {
@@ -197,4 +204,62 @@ body {
   33%  { opacity: 1; }
   41%  { opacity: 0; }
   100% { opacity: 0; }
+}
+
+// =========================================
+// 6. TEXTO Y CIFRAS (COLUMNA DERECHA)
+// =========================================
+.portada-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;    // Reparte el espacio para igualar altura con la foto
+  gap: 1.5rem;
+
+  &__titulo {
+    color: var(--primario);
+    font-size: 1.85rem;
+    margin-bottom: 0.75rem;
+  }
+
+  &__parrafo {
+    line-height: 1.7;
+    font-size: 1.05rem;
+  }
+
+  &__cifras {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+}
+
+.tarjeta-cifra {
+  background-color: $blanco-puro;
+  border-left: 4px solid var(--secundario);
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  &__numero {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primario);
+    margin-bottom: 0.2rem;
+  }
+
+  &__etiqueta {
+    font-size: 0.95rem;
+  }
+}
+
+// Adaptación a pantallas pequeñas o tablets
+@media (max-width: 900px) {
+  .portada-grid {
+    grid-template-columns: 1fr;      // Pasa a 1 sola columna vertical
+  }
+
+  .carrusel {
+    min-height: 380px;
+  }
 }

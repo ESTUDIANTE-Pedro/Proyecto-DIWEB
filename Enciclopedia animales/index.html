@@ -50,26 +50,56 @@
     </header>
 
     <main>
-        <!-- Aquí irá la foto cambiante y las dos columnas -->
-         <section class="carrusel">
-            <figure class="carrusel__item">
-                <img src="img/leon.jpg" alt="León africano" class="carrusel__img">
-            <figcaption class="carrusel__nombre">León africano</figcaption>
-        </figure>
+        <section class="portada-grid">
+            
+            <!-- COLUMNA IZQUIERDA: Carrusel de imágenes cambiantes -->
+            <div class="carrusel">
+                <figure class="carrusel__item">
+                    <img src="img/leon.jpg" alt="León africano" class="carrusel__img">
+                    <figcaption class="carrusel__nombre">León africano</figcaption>
+                </figure>
 
-        <figure class="carrusel__item">
-            <img src="img/tiburon.jpg" alt="Tiburón blanco" class="carrusel__img">
-            <figcaption class="carrusel__nombre">Tiburón blanco</figcaption>
-        </figure>
+                <figure class="carrusel__item">
+                    <img src="img/tiburon.jpg" alt="Tiburón blanco" class="carrusel__img">
+                    <figcaption class="carrusel__nombre">Tiburón blanco</figcaption>
+                </figure>
 
-        <figure class="carrusel__item">
-            <img src="img/aguila.jpg" alt="Águila real" class="carrusel__img">
-            <figcaption class="carrusel__nombre">Águila real</figcaption>
-         </figure>
+                <figure class="carrusel__item">
+                    <img src="img/aguila.jpg" alt="Águila real" class="carrusel__img">
+                    <figcaption class="carrusel__nombre">Águila real</figcaption>
+                </figure>
+            </div>
+
+            <!-- COLUMNA DERECHA: Texto explicativo y cifras -->
+            <div class="portada-info">
+                <article class="portada-info__texto">
+                    <h2 class="portada-info__titulo">¿Qué son los animales?</h2>
+                    <p class="portada-info__parrafo">
+                        El reino animal (<em>Animalia</em>) reúne a organismos pluricelulares y heterótrofos 
+                        que se caracterizan por su capacidad de desplazamiento, sus sistemas nerviosos y su 
+                        adaptación a todos los ecosistemas terrestres, acuáticos y aéreos.
+                    </p>
+                </article>
+
+                <div class="portada-info__cifras">
+                    <article class="tarjeta-cifra">
+                        <span class="tarjeta-cifra__numero">+1,5 millones</span>
+                        <p class="tarjeta-cifra__etiqueta">de especies descritas en el planeta</p>
+                    </article>
+
+                    <article class="tarjeta-cifra">
+                        <span class="tarjeta-cifra__numero">3 medios</span>
+                        <p class="tarjeta-cifra__etiqueta">hábitats terrestres, acuáticos y aéreos</p>
+                    </article>
+
+                    <article class="tarjeta-cifra">
+                        <span class="tarjeta-cifra__numero">+600 millones</span>
+                        <p class="tarjeta-cifra__etiqueta">de años de historia evolutiva</p>
+                    </article>
+                </div>
+            </div>
+
         </section>
-
-
-
     </main>
 
     <footer>

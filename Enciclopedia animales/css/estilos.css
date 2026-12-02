@@ -97,12 +97,20 @@ body {
   background-color: var(--secundario);
 }
 
+.portada-grid {
+  max-width: 1350px;
+  margin: 2.5rem auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
 .carrusel {
   position: relative;
-  width: 90%;
-  max-width: 1200px;
-  height: 620px;
-  margin: 2rem auto;
+  width: 100%;
+  min-height: 500px;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
@@ -169,5 +177,52 @@ body {
   }
   100% {
     opacity: 0;
+  }
+}
+.portada-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.portada-info__titulo {
+  color: var(--primario);
+  font-size: 1.85rem;
+  margin-bottom: 0.75rem;
+}
+.portada-info__parrafo {
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+.portada-info__cifras {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.tarjeta-cifra {
+  background-color: #FFFFFF;
+  border-left: 4px solid var(--secundario);
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.tarjeta-cifra__numero {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primario);
+  margin-bottom: 0.2rem;
+}
+.tarjeta-cifra__etiqueta {
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .portada-grid {
+    grid-template-columns: 1fr;
+  }
+  .carrusel {
+    min-height: 380px;
   }
 }/*# sourceMappingURL=estilos.css.map */
