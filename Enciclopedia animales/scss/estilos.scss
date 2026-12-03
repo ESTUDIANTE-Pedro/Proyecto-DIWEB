@@ -15,6 +15,7 @@ $ambar-calido: #F59E0B;
 
 :root {
   --bg-pagina:      #{$marfil-fondo};
+  --bg-tarjeta:     #{$blanco-puro};
   --texto-pagina:   #{$texto-oscuro};
   --primario:       #{$verde-bosque};
   --secundario:     #{$verde-hoja};
@@ -23,6 +24,7 @@ $ambar-calido: #F59E0B;
 
 body.tema-temidos {
   --bg-pagina:    #121214;
+  --bg-tarjeta:   #1E1E22;
   --texto-pagina: #F4F4F5;
   --primario:     #{$rojo-oscuro};
   --secundario:   #{$rojo-alerta};
@@ -30,6 +32,7 @@ body.tema-temidos {
 
 body.tema-populares {
   --bg-pagina:    #F0F7FF;
+  --bg-tarjeta:   #{$blanco-puro};
   --texto-pagina: #1E293B;
   --primario:     #{$azul-cobalto};
   --secundario:   #{$ambar-calido};
@@ -48,6 +51,13 @@ body {
   font-family: system-ui, -apple-system, sans-serif;
   background-color: var(--bg-pagina);
   color: var(--texto-pagina);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 // =========================================
@@ -82,7 +92,8 @@ body {
   &__item {
     position: relative;
 
-    &--desplegable:hover .submenu {
+    &--desplegable:hover .submenu,
+    &--desplegable:focus-within .submenu {
       display: block;
     }
   }
@@ -127,16 +138,17 @@ body {
     }
   }
 }
+
 // =========================================
 // 4. PORTADA: ESTRUCTURA EN DOS COLUMNAS
 // =========================================
 .portada-grid {
-  max-width: 1350px;                 // Aprovecha el ancho de pantallas panorámicas
+  max-width: 1600px;                 // Aprovecha el ancho de pantallas panorámicas
   margin: 2.5rem auto;               // Centrado con aire arriba y abajo
-  padding: 0 2rem;                   // Margen de seguridad a los lados
+  padding: 0 2.5rem;                 // Margen de seguridad a los lados
   display: grid;                     // Activa cuadrícula
-  grid-template-columns: 1.3fr 1fr;  // Izquierda más ancha (carrusel) / Derecha (texto)
-  gap: 2.5rem;                       // Separación entre ambas columnas
+  grid-template-columns: 1.6fr 1fr;  // Izquierda más ancha (carrusel) / Derecha (texto)
+  gap: 3.5rem;                       // Separación entre ambas columnas
   align-items: stretch;              // Iguala la altura de ambas columnas
 }
 
@@ -146,7 +158,7 @@ body {
 .carrusel {
   position: relative;
   width: 100%;                       // Ocupa el 100% de su columna izquierda
-  min-height: 500px;                 // Altura equilibrada con el texto de al lado
+  min-height: 540px;                 // Altura equilibrada con el texto de al lado
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
@@ -158,9 +170,9 @@ body {
     opacity: 0;
     animation: cambiarFoto 18s infinite;
 
-    &:nth-child(1) { animation-delay: 0s; }
-    &:nth-child(2) { animation-delay: 6s; }
-    &:nth-child(3) { animation-delay: 12s; }
+    &:nth-child(1) { animation-delay: -1.4s; }
+    &:nth-child(2) { animation-delay: 4.6s; }
+    &:nth-child(3) { animation-delay: 10.6s; }
   }
 
   &__img {
@@ -198,6 +210,7 @@ body {
   }
 }
 
+//Usa la opacidad para ir cambiando de foto
 @keyframes cambiarFoto {
   0%   { opacity: 0; }
   8%   { opacity: 1; }
@@ -234,7 +247,7 @@ body {
 }
 
 .tarjeta-cifra {
-  background-color: $blanco-puro;
+  background-color: var(--bg-tarjeta);
   border-left: 4px solid var(--secundario);
   padding: 1rem 1.25rem;
   border-radius: 6px;
@@ -253,13 +266,37 @@ body {
   }
 }
 
+// =========================================
+// 7. PIE DE PÁGINA (FOOTER)
+// =========================================
+.pie {
+  background-color: var(--primario);
+  color: var(--texto-cabecera);
+  text-align: center;
+  padding: 1.25rem 2rem;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+
+  &__texto {
+    margin: 0;
+    opacity: 0.92;
+  }
+}
+
 // Adaptación a pantallas pequeñas o tablets
 @media (max-width: 900px) {
   .portada-grid {
     grid-template-columns: 1fr;      // Pasa a 1 sola columna vertical
+    gap: 2rem;
   }
 
   .carrusel {
     min-height: 380px;
+
+    &__nombre {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 }

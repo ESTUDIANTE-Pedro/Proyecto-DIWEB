@@ -1,5 +1,6 @@
 :root {
   --bg-pagina: #F8F9F6;
+  --bg-tarjeta: #FFFFFF;
   --texto-pagina: #1E2421;
   --primario: #1B4332;
   --secundario: #40916C;
@@ -8,6 +9,7 @@
 
 body.tema-temidos {
   --bg-pagina: #121214;
+  --bg-tarjeta: #1E1E22;
   --texto-pagina: #F4F4F5;
   --primario: #991B1B;
   --secundario: #EF4444;
@@ -15,6 +17,7 @@ body.tema-temidos {
 
 body.tema-populares {
   --bg-pagina: #F0F7FF;
+  --bg-tarjeta: #FFFFFF;
   --texto-pagina: #1E293B;
   --primario: #1D4ED8;
   --secundario: #F59E0B;
@@ -30,6 +33,13 @@ body {
   font-family: system-ui, -apple-system, sans-serif;
   background-color: var(--bg-pagina);
   color: var(--texto-pagina);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 .cabecera {
@@ -58,7 +68,7 @@ body {
 .menu__item {
   position: relative;
 }
-.menu__item--desplegable:hover .submenu {
+.menu__item--desplegable:hover .submenu, .menu__item--desplegable:focus-within .submenu {
   display: block;
 }
 .menu__enlace {
@@ -98,19 +108,19 @@ body {
 }
 
 .portada-grid {
-  max-width: 1350px;
+  max-width: 1600px;
   margin: 2.5rem auto;
-  padding: 0 2rem;
+  padding: 0 2.5rem;
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 2.5rem;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 3.5rem;
   align-items: stretch;
 }
 
 .carrusel {
   position: relative;
   width: 100%;
-  min-height: 500px;
+  min-height: 540px;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
@@ -123,13 +133,13 @@ body {
   animation: cambiarFoto 18s infinite;
 }
 .carrusel__item:nth-child(1) {
-  animation-delay: 0s;
+  animation-delay: -1.4s;
 }
 .carrusel__item:nth-child(2) {
-  animation-delay: 6s;
+  animation-delay: 4.6s;
 }
 .carrusel__item:nth-child(3) {
-  animation-delay: 12s;
+  animation-delay: 10.6s;
 }
 .carrusel__img {
   width: 100%;
@@ -201,7 +211,7 @@ body {
 }
 
 .tarjeta-cifra {
-  background-color: #FFFFFF;
+  background-color: var(--bg-tarjeta);
   border-left: 4px solid var(--secundario);
   padding: 1rem 1.25rem;
   border-radius: 6px;
@@ -218,11 +228,30 @@ body {
   font-size: 0.95rem;
 }
 
+.pie {
+  background-color: var(--primario);
+  color: var(--texto-cabecera);
+  text-align: center;
+  padding: 1.25rem 2rem;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+.pie__texto {
+  margin: 0;
+  opacity: 0.92;
+}
+
 @media (max-width: 900px) {
   .portada-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
   .carrusel {
     min-height: 380px;
+  }
+  .carrusel__nombre {
+    opacity: 1;
+    transform: translateY(0);
   }
 }/*# sourceMappingURL=estilos.css.map */
