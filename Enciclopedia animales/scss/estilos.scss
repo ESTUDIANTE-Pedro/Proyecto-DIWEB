@@ -143,13 +143,13 @@ main {
 // 4. PORTADA: ESTRUCTURA EN DOS COLUMNAS
 // =========================================
 .portada-grid {
-  max-width: 1600px;                 // Aprovecha el ancho de pantallas panorámicas
-  margin: 2.5rem auto;               // Centrado con aire arriba y abajo
-  padding: 0 2.5rem;                 // Margen de seguridad a los lados
-  display: grid;                     // Activa cuadrícula
-  grid-template-columns: 1.6fr 1fr;  // Izquierda más ancha (carrusel) / Derecha (texto)
-  gap: 3.5rem;                       // Separación entre ambas columnas
-  align-items: stretch;              // Iguala la altura de ambas columnas
+  max-width: 1600px;
+  margin: 2.5rem auto;
+  padding: 0 2.5rem;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 3.5rem;
+  align-items: stretch;
 }
 
 // =========================================
@@ -157,8 +157,8 @@ main {
 // =========================================
 .carrusel {
   position: relative;
-  width: 100%;                       // Ocupa el 100% de su columna izquierda
-  min-height: 540px;                 // Altura equilibrada con el texto de al lado
+  width: 100%;
+  min-height: 540px;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
@@ -210,7 +210,6 @@ main {
   }
 }
 
-//Usa la opacidad para ir cambiando de foto
 @keyframes cambiarFoto {
   0%   { opacity: 0; }
   8%   { opacity: 1; }
@@ -225,7 +224,7 @@ main {
 .portada-info {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;    // Reparte el espacio para igualar altura con la foto
+  justify-content: space-between;
   gap: 1.5rem;
 
   &__titulo {
@@ -284,10 +283,9 @@ main {
   }
 }
 
-// Adaptación a pantallas pequeñas o tablets
 @media (max-width: 900px) {
   .portada-grid {
-    grid-template-columns: 1fr;      // Pasa a 1 sola columna vertical
+    grid-template-columns: 1fr;
     gap: 2rem;
   }
 
@@ -343,13 +341,30 @@ main {
   }
 }
 
+a.tarjeta,
 .tarjeta {
+  display: block;
+  text-decoration: none;
+  color: var(--texto-pagina);
+  cursor: pointer;
   background-color: var(--bg-tarjeta);
   border-radius: 14px;
   padding: 1.1rem 1.1rem 1.25rem;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
   border-left: 5px solid var(--secundario);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  &:hover,
+  &:visited,
+  &:focus {
+    text-decoration: none;
+    color: var(--texto-pagina);
+  }
 
   &:hover {
     transform: translateY(-5px);
@@ -369,6 +384,12 @@ main {
     color: var(--texto-pagina);
     font-size: 1.25rem;
     font-weight: 700;
+    text-decoration: none;
     margin: 0;
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
   }
 }

@@ -293,7 +293,12 @@ main {
   }
 }
 
+a.tarjeta,
 .tarjeta {
+  display: block;
+  text-decoration: none;
+  color: var(--texto-pagina);
+  cursor: pointer;
   background-color: var(--bg-tarjeta);
   border-radius: 14px;
   padding: 1.1rem 1.1rem 1.25rem;
@@ -301,10 +306,24 @@ main {
   border-left: 5px solid var(--secundario);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
+a.tarjeta a,
+.tarjeta a {
+  text-decoration: none;
+  color: inherit;
+}
+a.tarjeta:hover, a.tarjeta:visited, a.tarjeta:focus,
+.tarjeta:hover,
+.tarjeta:visited,
+.tarjeta:focus {
+  text-decoration: none;
+  color: var(--texto-pagina);
+}
+a.tarjeta:hover,
 .tarjeta:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
 }
+a.tarjeta__imagen,
 .tarjeta__imagen {
   width: 100%;
   aspect-ratio: 1/1;
@@ -314,9 +333,16 @@ main {
   display: block;
   margin-bottom: 1rem;
 }
+a.tarjeta__nombre,
 .tarjeta__nombre {
   color: var(--texto-pagina);
   font-size: 1.25rem;
   font-weight: 700;
+  text-decoration: none;
   margin: 0;
+}
+a.tarjeta__nombre a,
+.tarjeta__nombre a {
+  text-decoration: none;
+  color: inherit;
 }/*# sourceMappingURL=estilos.css.map */
