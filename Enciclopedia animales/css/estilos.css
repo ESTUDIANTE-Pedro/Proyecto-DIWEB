@@ -345,4 +345,189 @@ a.tarjeta__nombre a,
 .tarjeta__nombre a {
   text-decoration: none;
   color: inherit;
+}
+
+.ficha {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.migas {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  margin-bottom: 1.75rem;
+  color: var(--texto-pagina);
+}
+.migas__enlace {
+  color: var(--primario);
+  font-weight: 500;
+  text-decoration: none;
+}
+.migas__enlace:hover {
+  text-decoration: underline;
+}
+.migas__separador {
+  opacity: 0.6;
+}
+.migas__actual {
+  font-weight: 600;
+}
+
+.ficha__superior {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 2.5rem;
+}
+@media (max-width: 850px) {
+  .ficha__superior {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.ficha__foto-contenedor {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  background-color: var(--bg-tarjeta);
+}
+
+.ficha__foto {
+  width: 100%;
+  aspect-ratio: 4/4.3;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+
+.ficha__datos {
+  text-align: left;
+}
+
+.ficha__nombre {
+  color: var(--primario);
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 0.25rem;
+}
+
+.ficha__cientifico {
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--texto-pagina);
+  opacity: 0.85;
+  margin-bottom: 1.75rem;
+}
+
+.ficha__grid-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.35rem 2rem;
+  margin-bottom: 1.75rem;
+}
+@media (max-width: 500px) {
+  .ficha__grid-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ficha__subtitulo {
+  color: var(--primario);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.ficha__texto,
+.ficha__taxonomia {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--texto-pagina);
+}
+
+.barra {
+  width: 100%;
+  height: 12px;
+  background-color: #d8e2dc;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 0.35rem;
+}
+.barra__progreso {
+  height: 100%;
+  background-color: var(--secundario);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+.barra__valor {
+  display: block;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--texto-pagina);
+}
+
+.ficha__resumen {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--texto-pagina);
+}
+
+.ficha__inferior {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 3rem;
+  align-items: end;
+}
+@media (max-width: 850px) {
+  .ficha__inferior {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.relacionados__titulo {
+  color: var(--primario);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.relacionados__lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.tarjeta--mini {
+  padding: 0.65rem;
+  border-radius: 12px;
+}
+.tarjeta--mini .tarjeta__imagen {
+  margin-bottom: 0;
+  border-radius: 8px;
+}
+
+.boton-volver {
+  display: block;
+  width: 100%;
+  background-color: var(--primario);
+  color: var(--texto-cabecera);
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 1.05rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+.boton-volver:hover {
+  background-color: var(--secundario);
+  color: var(--texto-cabecera);
+  transform: translateY(-2px);
 }/*# sourceMappingURL=estilos.css.map */
