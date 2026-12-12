@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cobra real (Ophiophagus hannah): La serpiente venenosa más larga del mundo, conocida por su capucha y su potente veneno neurotóxico.">
     <title>Cobra real - Enciclopedia de animales</title>
     <link rel="stylesheet" href="../css/estilos.css">
 </head>
-<body>
+<body class="tema-temidos">
 
     <header class="cabecera">
         <h1 class="cabecera__titulo">Reino Animal</h1>
@@ -21,19 +22,19 @@
                     <a href="#" class="menu__enlace">Tipos ▾</a>
                     <ul class="submenu">
                         <li class="submenu__item">
-                            <a href="../mamiferos.html" class="submenu__enlace">Mamíferos</a>
+                            <a href="../Tipos/mamiferos.html" class="submenu__enlace">Mamíferos</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../reptiles.html" class="submenu__enlace">Reptiles</a>
+                            <a href="../Tipos/reptiles.html" class="submenu__enlace">Reptiles</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../anfibios.html" class="submenu__enlace">Anfibios</a>
+                            <a href="../Tipos/anfibios.html" class="submenu__enlace">Anfibios</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../peces.html" class="submenu__enlace">Peces</a>
+                            <a href="../Tipos/peces.html" class="submenu__enlace">Peces</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../aves.html" class="submenu__enlace">Aves</a>
+                            <a href="../Tipos/aves.html" class="submenu__enlace">Aves</a>
                         </li>
                     </ul>
                 </li>
@@ -85,7 +86,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Esperanza de vida</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Esperanza de vida: 20 años" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
                                 <div class="barra__progreso" style="width: 60%;"></div>
                             </div>
                             <span class="barra__valor">20 años</span>
@@ -93,7 +94,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Peso medio</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Peso medio: 6-9 kg" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45">
                                 <div class="barra__progreso" style="width: 45%;"></div>
                             </div>
                             <span class="barra__valor">6-9 kg</span>
@@ -101,7 +102,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Peligrosidad</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Peligrosidad: Extrema" aria-valuemin="0" aria-valuemax="100" aria-valuenow="98">
                                 <div class="barra__progreso" style="width: 98%;"></div>
                             </div>
                             <span class="barra__valor">Extrema</span>
@@ -109,7 +110,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Hábitat</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Hábitat: Selvas de Asia" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
                                 <div class="barra__progreso" style="width: 75%;"></div>
                             </div>
                             <span class="barra__valor">Selvas de Asia</span>
@@ -129,9 +130,11 @@
                     <div class="relacionados__lista">
                         <a href="cocodrilo.html" class="tarjeta tarjeta--mini">
                             <img src="../img/cocodrilo.jpg" alt="Cocodrilo de agua salada" class="tarjeta__imagen">
+                            <h3 class="tarjeta__nombre">Cocodrilo de agua salada</h3>
                         </a>
                         <a href="rana.html" class="tarjeta tarjeta--mini">
                             <img src="../img/rana.jpg" alt="Rana dardo dorada" class="tarjeta__imagen">
+                            <h3 class="tarjeta__nombre">Rana dardo dorada</h3>
                         </a>
                     </div>
                 </div>

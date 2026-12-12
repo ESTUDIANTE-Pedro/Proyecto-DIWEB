@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conejo (Oryctolagus cuniculus): Un pequeño mamífero sociable y herbívoro, conocido por sus orejas largas.">
     <title>Conejo - Enciclopedia de animales</title>
     <link rel="stylesheet" href="../css/estilos.css">
 </head>
-<body>
+<body class="tema-populares">
 
     <header class="cabecera">
         <h1 class="cabecera__titulo">Reino Animal</h1>
@@ -21,19 +22,19 @@
                     <a href="#" class="menu__enlace">Tipos ▾</a>
                     <ul class="submenu">
                         <li class="submenu__item">
-                            <a href="../mamiferos.html" class="submenu__enlace">Mamíferos</a>
+                            <a href="../Tipos/mamiferos.html" class="submenu__enlace">Mamíferos</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../reptiles.html" class="submenu__enlace">Reptiles</a>
+                            <a href="../Tipos/reptiles.html" class="submenu__enlace">Reptiles</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../anfibios.html" class="submenu__enlace">Anfibios</a>
+                            <a href="../Tipos/anfibios.html" class="submenu__enlace">Anfibios</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../peces.html" class="submenu__enlace">Peces</a>
+                            <a href="../Tipos/peces.html" class="submenu__enlace">Peces</a>
                         </li>
                         <li class="submenu__item">
-                            <a href="../aves.html" class="submenu__enlace">Aves</a>
+                            <a href="../Tipos/aves.html" class="submenu__enlace">Aves</a>
                         </li>
                     </ul>
                 </li>
@@ -85,7 +86,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Esperanza de vida</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Esperanza de vida: 8-12 años" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
                                 <div class="barra__progreso" style="width: 60%;"></div>
                             </div>
                             <span class="barra__valor">8-12 años</span>
@@ -93,7 +94,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Peso medio</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Peso medio: 1.5-2.5 kg" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
                                 <div class="barra__progreso" style="width: 25%;"></div>
                             </div>
                             <span class="barra__valor">1.5-2.5 kg</span>
@@ -101,7 +102,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Sociabilidad</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Sociabilidad: Tranquila y cariñosa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
                                 <div class="barra__progreso" style="width: 75%;"></div>
                             </div>
                             <span class="barra__valor">Tranquila y cariñosa</span>
@@ -109,7 +110,7 @@
 
                         <div class="ficha__bloque">
                             <h3 class="ficha__subtitulo">Cuidados</h3>
-                            <div class="barra">
+                            <div class="barra" role="progressbar" aria-label="Cuidados: Heno diario y espacio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65">
                                 <div class="barra__progreso" style="width: 65%;"></div>
                             </div>
                             <span class="barra__valor">Heno diario y espacio</span>
@@ -129,9 +130,11 @@
                     <div class="relacionados__lista">
                         <a href="perro.html" class="tarjeta tarjeta--mini">
                             <img src="../img/perro.jpg" alt="Perro" class="tarjeta__imagen">
+                            <h3 class="tarjeta__nombre">Perro</h3>
                         </a>
                         <a href="hamster.html" class="tarjeta tarjeta--mini">
-                            <img src="../img/hamster.jpg" alt="Hamster" class="tarjeta__imagen">
+                            <img src="../img/hamster.jpg" alt="Hámster" class="tarjeta__imagen">
+                            <h3 class="tarjeta__nombre">Hámster</h3>
                         </a>
                     </div>
                 </div>

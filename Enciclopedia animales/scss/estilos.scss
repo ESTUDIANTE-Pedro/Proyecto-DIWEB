@@ -168,11 +168,13 @@ main {
     inset: 0;
     margin: 0;
     opacity: 0;
-    animation: cambiarFoto 18s infinite;
+    animation: cambiarFoto 30s infinite;
 
-    &:nth-child(1) { animation-delay: -1.4s; }
-    &:nth-child(2) { animation-delay: 4.6s; }
-    &:nth-child(3) { animation-delay: 10.6s; }
+    &:nth-child(1) { animation-delay: -1.5s; }
+    &:nth-child(2) { animation-delay: 4.5s; }
+    &:nth-child(3) { animation-delay: 10.5s; }
+    &:nth-child(4) { animation-delay: 16.5s; }
+    &:nth-child(5) { animation-delay: 22.5s; }
   }
 
   &__img {
@@ -212,9 +214,9 @@ main {
 
 @keyframes cambiarFoto {
   0%   { opacity: 0; }
-  8%   { opacity: 1; }
-  33%  { opacity: 1; }
-  41%  { opacity: 0; }
+  5%   { opacity: 1; }
+  20%  { opacity: 1; }
+  25%  { opacity: 0; }
   100% { opacity: 0; }
 }
 
@@ -592,5 +594,134 @@ a.tarjeta,
     background-color: var(--secundario);
     color: var(--texto-cabecera);
     transform: translateY(-2px);
+  }
+}
+
+// =========================================
+// 10. PUNTOS DE CORTE: TABLET Y MÓVIL
+// Ordenador: 1024px o más (como estaba).
+// Tablet: de 768px a 1023px. Móvil: menos de 768px.
+// =========================================
+
+// Tablet
+@media (min-width: 768px) and (max-width: 1023px) {
+  .cabecera {
+    padding: 1rem 1.5rem;
+  }
+
+  .menu {
+    &__lista {
+      gap: 0.75rem;
+    }
+  }
+
+  .portada-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+  }
+
+  .carrusel {
+    min-height: 440px;
+
+    &__nombre {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .principal {
+    padding: 2rem 1.5rem 1rem;
+  }
+
+  .mascotas {
+    &__galeria {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+  }
+}
+
+// Móvil
+@media (max-width: 767px) {
+  .cabecera {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+
+    &__titulo {
+      text-align: center;
+    }
+  }
+
+  .menu {
+    &__lista {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.25rem 0.5rem;
+    }
+
+    &__enlace {
+      padding: 0.5rem 0.6rem;
+    }
+  }
+
+  .submenu {
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
+  }
+
+  .portada-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+  }
+
+  .carrusel {
+    min-height: 320px;
+
+    &__nombre {
+      opacity: 1;
+      transform: translateY(0);
+      font-size: 1rem;
+      bottom: 1rem;
+      left: 1rem;
+    }
+  }
+
+  .portada-info {
+    &__titulo {
+      font-size: 1.5rem;
+    }
+  }
+
+  .principal {
+    padding: 1.5rem 1rem 1rem;
+  }
+
+  .mascotas {
+    &__titulo {
+      font-size: 1.8rem;
+    }
+
+    &__descripcion {
+      margin-bottom: 2rem;
+    }
+
+    &__galeria {
+      gap: 1.25rem;
+    }
+  }
+
+  .ficha__nombre {
+    font-size: 2rem;
+  }
+
+  .pie {
+    padding: 1rem;
+    margin-top: 2rem;
   }
 }
